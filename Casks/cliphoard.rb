@@ -1,6 +1,6 @@
 cask "cliphoard" do
-  version "1.0"
-  sha256 "6e03317f7db9d3bca89ba84111e7e7d48fb1377c87ce27859849c4c6624c1219"
+  version "1.3"
+  sha256 "6f5c0265bc58247a80cf93a9b54da07e3e80f0f41591333383a0c56df7180e30"
 
   url "https://cliphoard.app/Cliphoard.dmg"
   name "Cliphoard"
@@ -13,6 +13,8 @@ cask "cliphoard" do
 
   zap trash: [
     "~/Library/Application Support/Cliphoard",
+    "~/Library/Preferences/allblue.Cliphoard.plist",
+    "~/Library/Saved Application State/allblue.Cliphoard.savedState",
     "~/Library/Preferences/com.renjiexu.ClipSearch.plist",
     "~/Library/Saved Application State/com.renjiexu.ClipSearch.savedState",
   ]
