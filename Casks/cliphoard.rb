@@ -1,6 +1,6 @@
 cask "cliphoard" do
-  version "1.3"
-  sha256 "b2db74c84864b59a35e2c265fd336a9a923274bc1349eadd1b682f931b137c38"
+  version "1.4"
+  sha256 "08f8ba7c719a81369db95774d084326f7e374b556987f95333385e09ec9f5bba"
 
   url "https://cliphoard.app/Cliphoard.dmg"
   name "Cliphoard"
